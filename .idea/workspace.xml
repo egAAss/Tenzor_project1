@@ -4,29 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6f92b34c-bb2e-4ee5-8d1d-4ab5d765bcb4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/tenzor_project.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/conftest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/download_path.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/base_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/saby_contacts_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/saby_download_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/saby_main_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/tensor_about_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/tensor_main_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_saby_scenario_2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_saby_scenario_3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_tensor_scenario_1.py" afterDir="false" />
-    </list>
+    <list default="true" id="6f92b34c-bb2e-4ee5-8d1d-4ab5d765bcb4" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
